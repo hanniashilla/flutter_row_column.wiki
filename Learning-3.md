@@ -40,4 +40,7 @@ class MyApp extends StatelessWidget {
 ```
 
 - `Column` digunakan untuk membuat kolom, disini widget yg di isi kedalam kolom akan secara otomatis ditempatkan dibawah widget sebelumnya
+- `Row` digunakan untuk membuat baris, disini widget yg di isi kedalam kolom akan secara otomatis ditempatkan disebelah widget sebelumnya
 - `<Widget>[]` digunakan untuk menampung widget
+- `MainAxisAlignment` digunakan untuk membuat pengaturan _alignment_. Pada Column, akan diatur secara vertikal. Untuk Row akan diatur secara horizontal
+- `CrossAxisAlignment` digunakan untuk memberikan tambahan pengaturan alignment
